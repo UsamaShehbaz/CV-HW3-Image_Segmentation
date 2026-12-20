@@ -37,6 +37,3 @@ Alternatively run --stage all. The validation step selects one positive spatial 
 
 Region labels refer to cluster identities, not semantic labels or connected components. For matched IoU we maximize total IoU by Hungarian one-to-one matching and divide by max(predicted count, reference count); unmatched regions contribute zero. ARI uses pixel contingency counts. Boundary F is harmonic mean of symmetric tolerance-based boundary precision and recall on resized maps, with tolerance 0.75% of image diagonal. Scores are averaged across annotations for each image, then across images.
 
-## Uploading to GitHub
-
-Open https://github.com/UsamaShehbaz/CV-HW3-Image_Segmentation while signed in as a user who can write to the repository. Upload the contents of this project folder (not a nested folder or the raw BSDS500 data), including run_me.py, README.md, requirements.txt, .gitignore, splits/, and results/. If using Git, clone the repository and copy these files into the clone, then use git add, git commit and git push. Confirm the README renders, the result CSVs and plots open, and the report's repository URL is accessible. The report PDF is a separate assignment submission.
