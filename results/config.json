@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "k": 8,
+  "long_edge": 240,
+  "sample": 1500,
+  "spatial_weights": [0.25, 0.5, 1.0],
+  "selected_weights": {"K-means": 1.0, "GMM": 1.0, "Ward": 1.0},
+  "selection_metric": "validation mean Hungarian-matched IoU",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "PIL": "13.0.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "AMD EPYC 9V74 (cloud Linux; one numerical thread)",
+  "threads": 1,
+  "source": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/resources.html",
+  "dataset_archive_sha256": "97e49d31764f3912f0c4122707d53062ac9e783ba0f095e447a4d53c1a41af8e"
+}
