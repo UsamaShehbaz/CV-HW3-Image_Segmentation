@@ -7,15 +7,7 @@
   "selected_weights": {"K-means": 1.0, "GMM": 1.0, "Ward": 1.0},
   "selection_metric": "validation mean Hungarian-matched IoU",
   "python": "3.12.16",
-  "packages": {
-    "numpy": "2.3.5",
-    "scipy": "1.17.0",
-    "sklearn": "1.8.0",
-    "PIL": "13.0.0",
-    "pandas": "2.2.3",
-    "matplotlib": "3.10.8",
-    "threadpoolctl": "3.6.0"
-  },
+  "packages": {"numpy":"2.3.5","scipy":"1.17.0","sklearn":"1.8.0","PIL":"13.0.0","pandas":"2.2.3","matplotlib":"3.10.8","threadpoolctl":"3.6.0"},
   "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
   "processor": "AMD EPYC 9V74 (cloud Linux; one numerical thread)",
   "threads": 1,
